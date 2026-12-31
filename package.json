@@ -4,6 +4,6 @@
 	"type": "module",
 	"description": "aer model catalog data, periodically refreshed from models.dev",
 	"dependencies": {
-		"@rook1echan/aer-llm": "^0.1.2"
+		"@rook1echan/aer-llm": "^0.2.0"
 	}
 }
