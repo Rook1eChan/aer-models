@@ -1,6 +1,6 @@
 # Model List
 
-> Initial snapshot from aer static data.
+> Refreshed at 2026-12-31T04:48:57.406Z from [models.dev](https://models.dev).
 
 ## openai
 
