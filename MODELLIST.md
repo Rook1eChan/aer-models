@@ -1,6 +1,6 @@
 # Model List
 
-> Refreshed at 2027-01-02T01:02:16.132Z from [models.dev](https://models.dev).
+> Refreshed at 2027-01-02T11:03:25.364Z from [models.dev](https://models.dev).
 
 ## openai
 
